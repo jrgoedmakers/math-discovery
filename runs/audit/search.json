@@ -1,0 +1,11030 @@
+[
+  {
+    "gene": [
+      -4,
+      -3,
+      2
+    ],
+    "error": 94,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -3,
+      3
+    ],
+    "error": 324,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -3,
+      4
+    ],
+    "error": 996,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      30
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -3,
+      5
+    ],
+    "error": 3146,
+    "counterexample": [
+      1,
+      0,
+      30,
+      -109
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -3,
+      6
+    ],
+    "error": 9922,
+    "counterexample": [
+      1,
+      0,
+      -109,
+      297
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -3,
+      7
+    ],
+    "error": 31080,
+    "counterexample": [
+      1,
+      0,
+      297,
+      -1079
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -3,
+      8
+    ],
+    "error": 98280,
+    "counterexample": [
+      1,
+      0,
+      -1079,
+      2940
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -3,
+      9
+    ],
+    "error": 307598,
+    "counterexample": [
+      1,
+      0,
+      2940,
+      -10681
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -3,
+      10
+    ],
+    "error": 972934,
+    "counterexample": [
+      1,
+      0,
+      -10681,
+      29103
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -3,
+      11
+    ],
+    "error": 3044844,
+    "counterexample": [
+      1,
+      0,
+      29103,
+      -105731
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -3,
+      12
+    ],
+    "error": 9631116,
+    "counterexample": [
+      1,
+      0,
+      -105731,
+      288090
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      2
+    ],
+    "error": 62,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      3
+    ],
+    "error": 176,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      4
+    ],
+    "error": 400,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      12
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      5
+    ],
+    "error": 994,
+    "counterexample": [
+      1,
+      0,
+      12,
+      -41
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      6
+    ],
+    "error": 2366,
+    "counterexample": [
+      1,
+      0,
+      -41,
+      70
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      7
+    ],
+    "error": 5760,
+    "counterexample": [
+      1,
+      0,
+      70,
+      -239
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      8
+    ],
+    "error": 13824,
+    "counterexample": [
+      1,
+      0,
+      -239,
+      408
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      9
+    ],
+    "error": 33538,
+    "counterexample": [
+      1,
+      0,
+      408,
+      -1393
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      10
+    ],
+    "error": 80606,
+    "counterexample": [
+      1,
+      0,
+      -1393,
+      2378
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      11
+    ],
+    "error": 195440,
+    "counterexample": [
+      1,
+      0,
+      2378,
+      -8119
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -2,
+      12
+    ],
+    "error": 469840,
+    "counterexample": [
+      1,
+      0,
+      -8119,
+      13860
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      2
+    ],
+    "error": 36,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      3
+    ],
+    "error": 60,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      4
+    ],
+    "error": 72,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      2
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      5
+    ],
+    "error": 89,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      6
+    ],
+    "error": 111,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      3
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      7
+    ],
+    "error": 126,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      8
+    ],
+    "error": 150,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      4
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      9
+    ],
+    "error": 165,
+    "counterexample": [
+      1,
+      0,
+      4,
+      -9
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      10
+    ],
+    "error": 189,
+    "counterexample": [
+      1,
+      0,
+      -9,
+      5
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      11
+    ],
+    "error": 204,
+    "counterexample": [
+      1,
+      0,
+      5,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      -1,
+      12
+    ],
+    "error": 228,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      6
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      2
+    ],
+    "error": 38,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      3
+    ],
+    "error": 26,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      4
+    ],
+    "error": 80,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      5
+    ],
+    "error": 112,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      6
+    ],
+    "error": 126,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      7
+    ],
+    "error": 294,
+    "counterexample": [
+      1,
+      0,
+      4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      8
+    ],
+    "error": 392,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      9
+    ],
+    "error": 500,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      15
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      10
+    ],
+    "error": 1094,
+    "counterexample": [
+      1,
+      0,
+      15,
+      -56
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      11
+    ],
+    "error": 1438,
+    "counterexample": [
+      1,
+      0,
+      -56,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      0,
+      12
+    ],
+    "error": 1896,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      56
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      2
+    ],
+    "error": 43,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      3
+    ],
+    "error": 35,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      4
+    ],
+    "error": 22,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      5
+    ],
+    "error": 87,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      6
+    ],
+    "error": 135,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      7
+    ],
+    "error": 112,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      8
+    ],
+    "error": 110,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      9
+    ],
+    "error": 312,
+    "counterexample": [
+      1,
+      0,
+      4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      10
+    ],
+    "error": 493,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      -19
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      11
+    ],
+    "error": 403,
+    "counterexample": [
+      1,
+      0,
+      -19,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      1,
+      12
+    ],
+    "error": 440,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      15
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      2
+    ],
+    "error": 66,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      3
+    ],
+    "error": 108,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      4
+    ],
+    "error": 152,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      5
+    ],
+    "error": 202,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      6
+    ],
+    "error": 252,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      -6
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      7
+    ],
+    "error": 302,
+    "counterexample": [
+      1,
+      0,
+      -6,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      8
+    ],
+    "error": 352,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      9
+    ],
+    "error": 402,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -9
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      10
+    ],
+    "error": 452,
+    "counterexample": [
+      1,
+      0,
+      -9,
+      -10
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      11
+    ],
+    "error": 502,
+    "counterexample": [
+      1,
+      0,
+      -10,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      2,
+      12
+    ],
+    "error": 552,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      -12
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      2
+    ],
+    "error": 96,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      3
+    ],
+    "error": 259,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      4
+    ],
+    "error": 684,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -21
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      5
+    ],
+    "error": 1794,
+    "counterexample": [
+      1,
+      0,
+      -21,
+      -55
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      6
+    ],
+    "error": 4699,
+    "counterexample": [
+      1,
+      0,
+      -55,
+      -144
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      7
+    ],
+    "error": 12304,
+    "counterexample": [
+      1,
+      0,
+      -144,
+      -377
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      8
+    ],
+    "error": 32214,
+    "counterexample": [
+      1,
+      0,
+      -377,
+      -987
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      9
+    ],
+    "error": 84339,
+    "counterexample": [
+      1,
+      0,
+      -987,
+      -2584
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      10
+    ],
+    "error": 220804,
+    "counterexample": [
+      1,
+      0,
+      -2584,
+      -6765
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      11
+    ],
+    "error": 578074,
+    "counterexample": [
+      1,
+      0,
+      -6765,
+      -17711
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      3,
+      12
+    ],
+    "error": 1513419,
+    "counterexample": [
+      1,
+      0,
+      -17711,
+      -46368
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      2
+    ],
+    "error": 138,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      3
+    ],
+    "error": 526,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      4
+    ],
+    "error": 1968,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      -56
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      5
+    ],
+    "error": 7348,
+    "counterexample": [
+      1,
+      0,
+      -56,
+      -209
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      6
+    ],
+    "error": 27426,
+    "counterexample": [
+      1,
+      0,
+      -209,
+      -780
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      7
+    ],
+    "error": 102358,
+    "counterexample": [
+      1,
+      0,
+      -780,
+      -2911
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      8
+    ],
+    "error": 382008,
+    "counterexample": [
+      1,
+      0,
+      -2911,
+      -10864
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      9
+    ],
+    "error": 1425676,
+    "counterexample": [
+      1,
+      0,
+      -10864,
+      -40545
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      10
+    ],
+    "error": 5320698,
+    "counterexample": [
+      1,
+      0,
+      -40545,
+      -151316
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      11
+    ],
+    "error": 19857118,
+    "counterexample": [
+      1,
+      0,
+      -151316,
+      -564719
+    ]
+  },
+  {
+    "gene": [
+      -4,
+      4,
+      12
+    ],
+    "error": 74107776,
+    "counterexample": [
+      1,
+      0,
+      -564719,
+      -2107560
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      2
+    ],
+    "error": 95,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      3
+    ],
+    "error": 334,
+    "counterexample": [
+      1,
+      0,
+      4,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      4
+    ],
+    "error": 1006,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      40
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      5
+    ],
+    "error": 3245,
+    "counterexample": [
+      1,
+      0,
+      40,
+      -109
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      6
+    ],
+    "error": 10021,
+    "counterexample": [
+      1,
+      0,
+      -109,
+      396
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      7
+    ],
+    "error": 32060,
+    "counterexample": [
+      1,
+      0,
+      396,
+      -1079
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      8
+    ],
+    "error": 99260,
+    "counterexample": [
+      1,
+      0,
+      -1079,
+      3920
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      9
+    ],
+    "error": 317299,
+    "counterexample": [
+      1,
+      0,
+      3920,
+      -10681
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      10
+    ],
+    "error": 982635,
+    "counterexample": [
+      1,
+      0,
+      -10681,
+      38804
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      11
+    ],
+    "error": 3140874,
+    "counterexample": [
+      1,
+      0,
+      38804,
+      -105731
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -4,
+      12
+    ],
+    "error": 9727146,
+    "counterexample": [
+      1,
+      0,
+      -105731,
+      384120
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      2
+    ],
+    "error": 45,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      3
+    ],
+    "error": 110,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      4
+    ],
+    "error": 194,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      8
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      5
+    ],
+    "error": 395,
+    "counterexample": [
+      1,
+      0,
+      8,
+      -19
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      6
+    ],
+    "error": 745,
+    "counterexample": [
+      1,
+      0,
+      -19,
+      30
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      7
+    ],
+    "error": 1456,
+    "counterexample": [
+      1,
+      0,
+      30,
+      -71
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      8
+    ],
+    "error": 2800,
+    "counterexample": [
+      1,
+      0,
+      -71,
+      112
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      9
+    ],
+    "error": 5415,
+    "counterexample": [
+      1,
+      0,
+      112,
+      -265
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      10
+    ],
+    "error": 10469,
+    "counterexample": [
+      1,
+      0,
+      -265,
+      418
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      11
+    ],
+    "error": 20190,
+    "counterexample": [
+      1,
+      0,
+      418,
+      -989
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -2,
+      12
+    ],
+    "error": 39090,
+    "counterexample": [
+      1,
+      0,
+      -989,
+      1560
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      2
+    ],
+    "error": 28,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      3
+    ],
+    "error": 34,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      4
+    ],
+    "error": 31,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      5
+    ],
+    "error": 16,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      6
+    ],
+    "error": 26,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      7
+    ],
+    "error": 17,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      8
+    ],
+    "error": 32,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      9
+    ],
+    "error": 30,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      2
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      10
+    ],
+    "error": 23,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      11
+    ],
+    "error": 26,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      -1,
+      12
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      2
+    ],
+    "error": 33,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      3
+    ],
+    "error": 18,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      4
+    ],
+    "error": 51,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      5
+    ],
+    "error": 70,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      6
+    ],
+    "error": 65,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      7
+    ],
+    "error": 131,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      8
+    ],
+    "error": 168,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      9
+    ],
+    "error": 188,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      8
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      10
+    ],
+    "error": 341,
+    "counterexample": [
+      1,
+      0,
+      8,
+      -21
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      11
+    ],
+    "error": 425,
+    "counterexample": [
+      1,
+      0,
+      -21,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      0,
+      12
+    ],
+    "error": 510,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      21
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      2
+    ],
+    "error": 36,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      3
+    ],
+    "error": 30,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      4
+    ],
+    "error": 15,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      5
+    ],
+    "error": 56,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      6
+    ],
+    "error": 80,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      7
+    ],
+    "error": 69,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      8
+    ],
+    "error": 56,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      9
+    ],
+    "error": 138,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      10
+    ],
+    "error": 203,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      11
+    ],
+    "error": 172,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      1,
+      12
+    ],
+    "error": 164,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      8
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      2
+    ],
+    "error": 57,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      3
+    ],
+    "error": 92,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      4
+    ],
+    "error": 128,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      5
+    ],
+    "error": 170,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      6
+    ],
+    "error": 212,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      -6
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      7
+    ],
+    "error": 254,
+    "counterexample": [
+      1,
+      0,
+      -6,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      8
+    ],
+    "error": 296,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      9
+    ],
+    "error": 338,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -9
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      10
+    ],
+    "error": 380,
+    "counterexample": [
+      1,
+      0,
+      -9,
+      -10
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      11
+    ],
+    "error": 422,
+    "counterexample": [
+      1,
+      0,
+      -10,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      2,
+      12
+    ],
+    "error": 464,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      -12
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      2
+    ],
+    "error": 84,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      3
+    ],
+    "error": 226,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      4
+    ],
+    "error": 597,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -21
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      5
+    ],
+    "error": 1566,
+    "counterexample": [
+      1,
+      0,
+      -21,
+      -55
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      6
+    ],
+    "error": 4102,
+    "counterexample": [
+      1,
+      0,
+      -55,
+      -144
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      7
+    ],
+    "error": 10741,
+    "counterexample": [
+      1,
+      0,
+      -144,
+      -377
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      8
+    ],
+    "error": 28122,
+    "counterexample": [
+      1,
+      0,
+      -377,
+      -987
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      9
+    ],
+    "error": 73626,
+    "counterexample": [
+      1,
+      0,
+      -987,
+      -2584
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      10
+    ],
+    "error": 192757,
+    "counterexample": [
+      1,
+      0,
+      -2584,
+      -6765
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      11
+    ],
+    "error": 504646,
+    "counterexample": [
+      1,
+      0,
+      -6765,
+      -17711
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      3,
+      12
+    ],
+    "error": 1321182,
+    "counterexample": [
+      1,
+      0,
+      -17711,
+      -46368
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      2
+    ],
+    "error": 123,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      3
+    ],
+    "error": 469,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      4
+    ],
+    "error": 1755,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      -56
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      5
+    ],
+    "error": 6553,
+    "counterexample": [
+      1,
+      0,
+      -56,
+      -209
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      6
+    ],
+    "error": 24459,
+    "counterexample": [
+      1,
+      0,
+      -209,
+      -780
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      7
+    ],
+    "error": 91285,
+    "counterexample": [
+      1,
+      0,
+      -780,
+      -2911
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      8
+    ],
+    "error": 340683,
+    "counterexample": [
+      1,
+      0,
+      -2911,
+      -10864
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      9
+    ],
+    "error": 1271449,
+    "counterexample": [
+      1,
+      0,
+      -10864,
+      -40545
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      10
+    ],
+    "error": 4745115,
+    "counterexample": [
+      1,
+      0,
+      -40545,
+      -151316
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      11
+    ],
+    "error": 17709013,
+    "counterexample": [
+      1,
+      0,
+      -151316,
+      -564719
+    ]
+  },
+  {
+    "gene": [
+      -3,
+      4,
+      12
+    ],
+    "error": 66090939,
+    "counterexample": [
+      1,
+      0,
+      -564719,
+      -2107560
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      2
+    ],
+    "error": 64,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      3
+    ],
+    "error": 188,
+    "counterexample": [
+      1,
+      0,
+      4,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      4
+    ],
+    "error": 412,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      24
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      5
+    ],
+    "error": 1064,
+    "counterexample": [
+      1,
+      0,
+      24,
+      -41
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      6
+    ],
+    "error": 2436,
+    "counterexample": [
+      1,
+      0,
+      -41,
+      140
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      7
+    ],
+    "error": 6168,
+    "counterexample": [
+      1,
+      0,
+      140,
+      -239
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      8
+    ],
+    "error": 14232,
+    "counterexample": [
+      1,
+      0,
+      -239,
+      816
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      9
+    ],
+    "error": 35916,
+    "counterexample": [
+      1,
+      0,
+      816,
+      -1393
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      10
+    ],
+    "error": 82984,
+    "counterexample": [
+      1,
+      0,
+      -1393,
+      4756
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      11
+    ],
+    "error": 209300,
+    "counterexample": [
+      1,
+      0,
+      4756,
+      -8119
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -4,
+      12
+    ],
+    "error": 483700,
+    "counterexample": [
+      1,
+      0,
+      -8119,
+      27720
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      2
+    ],
+    "error": 46,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      3
+    ],
+    "error": 114,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      4
+    ],
+    "error": 198,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      12
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      5
+    ],
+    "error": 410,
+    "counterexample": [
+      1,
+      0,
+      12,
+      -19
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      6
+    ],
+    "error": 760,
+    "counterexample": [
+      1,
+      0,
+      -19,
+      45
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      7
+    ],
+    "error": 1512,
+    "counterexample": [
+      1,
+      0,
+      45,
+      -71
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      8
+    ],
+    "error": 2856,
+    "counterexample": [
+      1,
+      0,
+      -71,
+      168
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      9
+    ],
+    "error": 5624,
+    "counterexample": [
+      1,
+      0,
+      168,
+      -265
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      10
+    ],
+    "error": 10678,
+    "counterexample": [
+      1,
+      0,
+      -265,
+      627
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      11
+    ],
+    "error": 20970,
+    "counterexample": [
+      1,
+      0,
+      627,
+      -989
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -3,
+      12
+    ],
+    "error": 39870,
+    "counterexample": [
+      1,
+      0,
+      -989,
+      2340
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      2
+    ],
+    "error": 22,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      3
+    ],
+    "error": 13,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      4
+    ],
+    "error": 27,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      5
+    ],
+    "error": 13,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      6
+    ],
+    "error": 22,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      7
+    ],
+    "error": 23,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      8
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      9
+    ],
+    "error": 28,
+    "counterexample": [
+      1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      10
+    ],
+    "error": 22,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      11
+    ],
+    "error": 13,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      -1,
+      12
+    ],
+    "error": 27,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      2
+    ],
+    "error": 28,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      3
+    ],
+    "error": 10,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      4
+    ],
+    "error": 28,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      5
+    ],
+    "error": 38,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      6
+    ],
+    "error": 20,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      7
+    ],
+    "error": 38,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      8
+    ],
+    "error": 48,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      9
+    ],
+    "error": 30,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      3
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      10
+    ],
+    "error": 48,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      11
+    ],
+    "error": 58,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      0,
+      12
+    ],
+    "error": 40,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      4
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      2
+    ],
+    "error": 29,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      3
+    ],
+    "error": 27,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      4
+    ],
+    "error": 8,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      5
+    ],
+    "error": 31,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      6
+    ],
+    "error": 39,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      7
+    ],
+    "error": 38,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      8
+    ],
+    "error": 16,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      9
+    ],
+    "error": 40,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      10
+    ],
+    "error": 51,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      11
+    ],
+    "error": 49,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      1,
+      12
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      3
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      2
+    ],
+    "error": 48,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      3
+    ],
+    "error": 76,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      4
+    ],
+    "error": 104,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      5
+    ],
+    "error": 138,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      6
+    ],
+    "error": 172,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      -6
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      7
+    ],
+    "error": 206,
+    "counterexample": [
+      1,
+      0,
+      -6,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      8
+    ],
+    "error": 240,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      9
+    ],
+    "error": 274,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -9
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      10
+    ],
+    "error": 308,
+    "counterexample": [
+      1,
+      0,
+      -9,
+      -10
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      11
+    ],
+    "error": 342,
+    "counterexample": [
+      1,
+      0,
+      -10,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      2,
+      12
+    ],
+    "error": 376,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      -12
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      2
+    ],
+    "error": 72,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      3
+    ],
+    "error": 193,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      4
+    ],
+    "error": 510,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -21
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      5
+    ],
+    "error": 1338,
+    "counterexample": [
+      1,
+      0,
+      -21,
+      -55
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      6
+    ],
+    "error": 3505,
+    "counterexample": [
+      1,
+      0,
+      -55,
+      -144
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      7
+    ],
+    "error": 9178,
+    "counterexample": [
+      1,
+      0,
+      -144,
+      -377
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      8
+    ],
+    "error": 24030,
+    "counterexample": [
+      1,
+      0,
+      -377,
+      -987
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      9
+    ],
+    "error": 62913,
+    "counterexample": [
+      1,
+      0,
+      -987,
+      -2584
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      10
+    ],
+    "error": 164710,
+    "counterexample": [
+      1,
+      0,
+      -2584,
+      -6765
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      11
+    ],
+    "error": 431218,
+    "counterexample": [
+      1,
+      0,
+      -6765,
+      -17711
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      3,
+      12
+    ],
+    "error": 1128945,
+    "counterexample": [
+      1,
+      0,
+      -17711,
+      -46368
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      2
+    ],
+    "error": 108,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      3
+    ],
+    "error": 412,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      4
+    ],
+    "error": 1542,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      -56
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      5
+    ],
+    "error": 5758,
+    "counterexample": [
+      1,
+      0,
+      -56,
+      -209
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      6
+    ],
+    "error": 21492,
+    "counterexample": [
+      1,
+      0,
+      -209,
+      -780
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      7
+    ],
+    "error": 80212,
+    "counterexample": [
+      1,
+      0,
+      -780,
+      -2911
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      8
+    ],
+    "error": 299358,
+    "counterexample": [
+      1,
+      0,
+      -2911,
+      -10864
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      9
+    ],
+    "error": 1117222,
+    "counterexample": [
+      1,
+      0,
+      -10864,
+      -40545
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      10
+    ],
+    "error": 4169532,
+    "counterexample": [
+      1,
+      0,
+      -40545,
+      -151316
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      11
+    ],
+    "error": 15560908,
+    "counterexample": [
+      1,
+      0,
+      -151316,
+      -564719
+    ]
+  },
+  {
+    "gene": [
+      -2,
+      4,
+      12
+    ],
+    "error": 58074102,
+    "counterexample": [
+      1,
+      0,
+      -564719,
+      -2107560
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      2
+    ],
+    "error": 33,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      3
+    ],
+    "error": 66,
+    "counterexample": [
+      1,
+      0,
+      4,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      4
+    ],
+    "error": 66,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      8
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      5
+    ],
+    "error": 99,
+    "counterexample": [
+      1,
+      0,
+      8,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      6
+    ],
+    "error": 99,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      12
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      7
+    ],
+    "error": 132,
+    "counterexample": [
+      1,
+      0,
+      12,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      8
+    ],
+    "error": 132,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      16
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      9
+    ],
+    "error": 165,
+    "counterexample": [
+      1,
+      0,
+      16,
+      -9
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      10
+    ],
+    "error": 165,
+    "counterexample": [
+      1,
+      0,
+      -9,
+      20
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      11
+    ],
+    "error": 198,
+    "counterexample": [
+      1,
+      0,
+      20,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -4,
+      12
+    ],
+    "error": 198,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      24
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      2
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      3
+    ],
+    "error": 36,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      4
+    ],
+    "error": 27,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      3
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      5
+    ],
+    "error": 14,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      6
+    ],
+    "error": 32,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      7
+    ],
+    "error": 19,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      8
+    ],
+    "error": 42,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      9
+    ],
+    "error": 30,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      10
+    ],
+    "error": 29,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      11
+    ],
+    "error": 26,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -3,
+      12
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      2
+    ],
+    "error": 19,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      3
+    ],
+    "error": 14,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      4
+    ],
+    "error": 27,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      5
+    ],
+    "error": 13,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      6
+    ],
+    "error": 25,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      7
+    ],
+    "error": 23,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      8
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      9
+    ],
+    "error": 29,
+    "counterexample": [
+      1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      10
+    ],
+    "error": 19,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      11
+    ],
+    "error": 14,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      -2,
+      12
+    ],
+    "error": 27,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      2
+    ],
+    "error": 23,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      3
+    ],
+    "error": 10,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      4
+    ],
+    "error": 11,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      5
+    ],
+    "error": 25,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      6
+    ],
+    "error": 19,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      7
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      8
+    ],
+    "error": 21,
+    "counterexample": [
+      1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      9
+    ],
+    "error": 23,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      10
+    ],
+    "error": 10,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      11
+    ],
+    "error": 11,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      0,
+      12
+    ],
+    "error": 25,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      2
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      3
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      4
+    ],
+    "error": 9,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      5
+    ],
+    "error": 12,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      6
+    ],
+    "error": 22,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      7
+    ],
+    "error": 25,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      8
+    ],
+    "error": 18,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      9
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      10
+    ],
+    "error": 21,
+    "counterexample": [
+      1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      11
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      1,
+      12
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      2
+    ],
+    "error": 39,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      3
+    ],
+    "error": 60,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      4
+    ],
+    "error": 82,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      5
+    ],
+    "error": 106,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      6
+    ],
+    "error": 132,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      -6
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      7
+    ],
+    "error": 158,
+    "counterexample": [
+      1,
+      0,
+      -6,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      8
+    ],
+    "error": 184,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      9
+    ],
+    "error": 210,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -9
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      10
+    ],
+    "error": 236,
+    "counterexample": [
+      1,
+      0,
+      -9,
+      -10
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      11
+    ],
+    "error": 262,
+    "counterexample": [
+      1,
+      0,
+      -10,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      2,
+      12
+    ],
+    "error": 288,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      -12
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      2
+    ],
+    "error": 60,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      3
+    ],
+    "error": 160,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      4
+    ],
+    "error": 423,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -21
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      5
+    ],
+    "error": 1110,
+    "counterexample": [
+      1,
+      0,
+      -21,
+      -55
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      6
+    ],
+    "error": 2908,
+    "counterexample": [
+      1,
+      0,
+      -55,
+      -144
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      7
+    ],
+    "error": 7615,
+    "counterexample": [
+      1,
+      0,
+      -144,
+      -377
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      8
+    ],
+    "error": 19938,
+    "counterexample": [
+      1,
+      0,
+      -377,
+      -987
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      9
+    ],
+    "error": 52200,
+    "counterexample": [
+      1,
+      0,
+      -987,
+      -2584
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      10
+    ],
+    "error": 136663,
+    "counterexample": [
+      1,
+      0,
+      -2584,
+      -6765
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      11
+    ],
+    "error": 357790,
+    "counterexample": [
+      1,
+      0,
+      -6765,
+      -17711
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      3,
+      12
+    ],
+    "error": 936708,
+    "counterexample": [
+      1,
+      0,
+      -17711,
+      -46368
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      2
+    ],
+    "error": 93,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      3
+    ],
+    "error": 355,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      4
+    ],
+    "error": 1329,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      -56
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      5
+    ],
+    "error": 4963,
+    "counterexample": [
+      1,
+      0,
+      -56,
+      -209
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      6
+    ],
+    "error": 18525,
+    "counterexample": [
+      1,
+      0,
+      -209,
+      -780
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      7
+    ],
+    "error": 69139,
+    "counterexample": [
+      1,
+      0,
+      -780,
+      -2911
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      8
+    ],
+    "error": 258033,
+    "counterexample": [
+      1,
+      0,
+      -2911,
+      -10864
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      9
+    ],
+    "error": 962995,
+    "counterexample": [
+      1,
+      0,
+      -10864,
+      -40545
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      10
+    ],
+    "error": 3593949,
+    "counterexample": [
+      1,
+      0,
+      -40545,
+      -151316
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      11
+    ],
+    "error": 13412803,
+    "counterexample": [
+      1,
+      0,
+      -151316,
+      -564719
+    ]
+  },
+  {
+    "gene": [
+      -1,
+      4,
+      12
+    ],
+    "error": 50057265,
+    "counterexample": [
+      1,
+      0,
+      -564719,
+      -2107560
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      2
+    ],
+    "error": 38,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      3
+    ],
+    "error": 30,
+    "counterexample": [
+      1,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      4
+    ],
+    "error": 96,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      5
+    ],
+    "error": 118,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      15
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      6
+    ],
+    "error": 138,
+    "counterexample": [
+      1,
+      0,
+      15,
+      4
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      7
+    ],
+    "error": 356,
+    "counterexample": [
+      1,
+      0,
+      4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      8
+    ],
+    "error": 416,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      56
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      9
+    ],
+    "error": 540,
+    "counterexample": [
+      1,
+      0,
+      56,
+      15
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      10
+    ],
+    "error": 1326,
+    "counterexample": [
+      1,
+      0,
+      15,
+      -56
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      11
+    ],
+    "error": 1528,
+    "counterexample": [
+      1,
+      0,
+      -56,
+      209
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -4,
+      12
+    ],
+    "error": 2040,
+    "counterexample": [
+      1,
+      0,
+      209,
+      56
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      2
+    ],
+    "error": 33,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      3
+    ],
+    "error": 22,
+    "counterexample": [
+      1,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      4
+    ],
+    "error": 60,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      5
+    ],
+    "error": 75,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      8
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      6
+    ],
+    "error": 75,
+    "counterexample": [
+      1,
+      0,
+      8,
+      3
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      7
+    ],
+    "error": 157,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      8
+    ],
+    "error": 183,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      21
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      9
+    ],
+    "error": 212,
+    "counterexample": [
+      1,
+      0,
+      21,
+      8
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      10
+    ],
+    "error": 410,
+    "counterexample": [
+      1,
+      0,
+      8,
+      -21
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      11
+    ],
+    "error": 465,
+    "counterexample": [
+      1,
+      0,
+      -21,
+      55
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -3,
+      12
+    ],
+    "error": 570,
+    "counterexample": [
+      1,
+      0,
+      55,
+      21
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      2
+    ],
+    "error": 28,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      3
+    ],
+    "error": 14,
+    "counterexample": [
+      1,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      4
+    ],
+    "error": 32,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      5
+    ],
+    "error": 42,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      3
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      6
+    ],
+    "error": 28,
+    "counterexample": [
+      1,
+      0,
+      3,
+      2
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      7
+    ],
+    "error": 46,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      8
+    ],
+    "error": 56,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      4
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      9
+    ],
+    "error": 42,
+    "counterexample": [
+      1,
+      0,
+      4,
+      3
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      10
+    ],
+    "error": 60,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      11
+    ],
+    "error": 70,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      5
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -2,
+      12
+    ],
+    "error": 56,
+    "counterexample": [
+      1,
+      0,
+      5,
+      4
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      2
+    ],
+    "error": 25,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      3
+    ],
+    "error": 12,
+    "counterexample": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      4
+    ],
+    "error": 12,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      5
+    ],
+    "error": 29,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      6
+    ],
+    "error": 19,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      7
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      8
+    ],
+    "error": 22,
+    "counterexample": [
+      1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      9
+    ],
+    "error": 25,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      10
+    ],
+    "error": 12,
+    "counterexample": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      11
+    ],
+    "error": 12,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      -1,
+      12
+    ],
+    "error": 29,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      0,
+      1,
+      2
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      1,
+      3
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      0,
+      1,
+      4
+    ],
+    "error": 17,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      1,
+      5
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      0,
+      1,
+      6
+    ],
+    "error": 18,
+    "counterexample": [
+      1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      1,
+      7
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      1,
+      8
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      0,
+      1,
+      9
+    ],
+    "error": 17,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      1,
+      10
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      0,
+      1,
+      11
+    ],
+    "error": 18,
+    "counterexample": [
+      1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      1,
+      12
+    ],
+    "error": 24,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      2
+    ],
+    "error": 36,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      3
+    ],
+    "error": 52,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      4
+    ],
+    "error": 70,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      5
+    ],
+    "error": 90,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      6
+    ],
+    "error": 110,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      -6
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      7
+    ],
+    "error": 132,
+    "counterexample": [
+      1,
+      0,
+      -6,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      8
+    ],
+    "error": 154,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      9
+    ],
+    "error": 176,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -9
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      10
+    ],
+    "error": 198,
+    "counterexample": [
+      1,
+      0,
+      -9,
+      -10
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      11
+    ],
+    "error": 220,
+    "counterexample": [
+      1,
+      0,
+      -10,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      0,
+      2,
+      12
+    ],
+    "error": 242,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      -12
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      2
+    ],
+    "error": 55,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      3
+    ],
+    "error": 139,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      4
+    ],
+    "error": 369,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -21
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      5
+    ],
+    "error": 969,
+    "counterexample": [
+      1,
+      0,
+      -21,
+      -55
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      6
+    ],
+    "error": 2539,
+    "counterexample": [
+      1,
+      0,
+      -55,
+      -144
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      7
+    ],
+    "error": 6649,
+    "counterexample": [
+      1,
+      0,
+      -144,
+      -377
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      8
+    ],
+    "error": 17409,
+    "counterexample": [
+      1,
+      0,
+      -377,
+      -987
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      9
+    ],
+    "error": 45579,
+    "counterexample": [
+      1,
+      0,
+      -987,
+      -2584
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      10
+    ],
+    "error": 119329,
+    "counterexample": [
+      1,
+      0,
+      -2584,
+      -6765
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      11
+    ],
+    "error": 312409,
+    "counterexample": [
+      1,
+      0,
+      -6765,
+      -17711
+    ]
+  },
+  {
+    "gene": [
+      0,
+      3,
+      12
+    ],
+    "error": 817899,
+    "counterexample": [
+      1,
+      0,
+      -17711,
+      -46368
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      2
+    ],
+    "error": 86,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      3
+    ],
+    "error": 318,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      4
+    ],
+    "error": 1192,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      -56
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      5
+    ],
+    "error": 4452,
+    "counterexample": [
+      1,
+      0,
+      -56,
+      -209
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      6
+    ],
+    "error": 16618,
+    "counterexample": [
+      1,
+      0,
+      -209,
+      -780
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      7
+    ],
+    "error": 62022,
+    "counterexample": [
+      1,
+      0,
+      -780,
+      -2911
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      8
+    ],
+    "error": 231472,
+    "counterexample": [
+      1,
+      0,
+      -2911,
+      -10864
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      9
+    ],
+    "error": 863868,
+    "counterexample": [
+      1,
+      0,
+      -10864,
+      -40545
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      10
+    ],
+    "error": 3224002,
+    "counterexample": [
+      1,
+      0,
+      -40545,
+      -151316
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      11
+    ],
+    "error": 12032142,
+    "counterexample": [
+      1,
+      0,
+      -151316,
+      -564719
+    ]
+  },
+  {
+    "gene": [
+      0,
+      4,
+      12
+    ],
+    "error": 44904568,
+    "counterexample": [
+      1,
+      0,
+      -564719,
+      -2107560
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      2
+    ],
+    "error": 53,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      3
+    ],
+    "error": 44,
+    "counterexample": [
+      1,
+      0,
+      4,
+      5
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      4
+    ],
+    "error": 31,
+    "counterexample": [
+      1,
+      0,
+      5,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      5
+    ],
+    "error": 107,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      6
+    ],
+    "error": 175,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      15
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      7
+    ],
+    "error": 147,
+    "counterexample": [
+      1,
+      0,
+      15,
+      19
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      8
+    ],
+    "error": 142,
+    "counterexample": [
+      1,
+      0,
+      19,
+      4
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      9
+    ],
+    "error": 397,
+    "counterexample": [
+      1,
+      0,
+      4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      10
+    ],
+    "error": 645,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      56
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      11
+    ],
+    "error": 530,
+    "counterexample": [
+      1,
+      0,
+      56,
+      71
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -4,
+      12
+    ],
+    "error": 555,
+    "counterexample": [
+      1,
+      0,
+      71,
+      15
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      2
+    ],
+    "error": 44,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      3
+    ],
+    "error": 38,
+    "counterexample": [
+      1,
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      4
+    ],
+    "error": 23,
+    "counterexample": [
+      1,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      5
+    ],
+    "error": 68,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      6
+    ],
+    "error": 104,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      8
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      7
+    ],
+    "error": 93,
+    "counterexample": [
+      1,
+      0,
+      8,
+      11
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      8
+    ],
+    "error": 78,
+    "counterexample": [
+      1,
+      0,
+      11,
+      3
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      9
+    ],
+    "error": 178,
+    "counterexample": [
+      1,
+      0,
+      3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      10
+    ],
+    "error": 269,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      21
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      11
+    ],
+    "error": 234,
+    "counterexample": [
+      1,
+      0,
+      21,
+      29
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -3,
+      12
+    ],
+    "error": 220,
+    "counterexample": [
+      1,
+      0,
+      29,
+      8
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      2
+    ],
+    "error": 35,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      3
+    ],
+    "error": 32,
+    "counterexample": [
+      1,
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      4
+    ],
+    "error": 15,
+    "counterexample": [
+      1,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      5
+    ],
+    "error": 37,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      6
+    ],
+    "error": 51,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      3
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      7
+    ],
+    "error": 51,
+    "counterexample": [
+      1,
+      0,
+      3,
+      5
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      8
+    ],
+    "error": 30,
+    "counterexample": [
+      1,
+      0,
+      5,
+      2
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      9
+    ],
+    "error": 53,
+    "counterexample": [
+      1,
+      0,
+      2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      10
+    ],
+    "error": 71,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      4
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      11
+    ],
+    "error": 70,
+    "counterexample": [
+      1,
+      0,
+      4,
+      7
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -2,
+      12
+    ],
+    "error": 45,
+    "counterexample": [
+      1,
+      0,
+      7,
+      3
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      2
+    ],
+    "error": 28,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      3
+    ],
+    "error": 26,
+    "counterexample": [
+      1,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      4
+    ],
+    "error": 13,
+    "counterexample": [
+      1,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      5
+    ],
+    "error": 14,
+    "counterexample": [
+      1,
+      0,
+      1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      6
+    ],
+    "error": 28,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      7
+    ],
+    "error": 31,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      8
+    ],
+    "error": 20,
+    "counterexample": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      9
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      10
+    ],
+    "error": 21,
+    "counterexample": [
+      1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      11
+    ],
+    "error": 28,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      -1,
+      12
+    ],
+    "error": 26,
+    "counterexample": [
+      1,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      1,
+      0,
+      2
+    ],
+    "error": 27,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      1,
+      0,
+      3
+    ],
+    "error": 26,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      0,
+      4
+    ],
+    "error": 19,
+    "counterexample": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      0,
+      5
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      1,
+      0,
+      6
+    ],
+    "error": 17,
+    "counterexample": [
+      1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      0,
+      7
+    ],
+    "error": 27,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      1,
+      0,
+      8
+    ],
+    "error": 26,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      0,
+      9
+    ],
+    "error": 19,
+    "counterexample": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      0,
+      10
+    ],
+    "error": 0,
+    "counterexample": null
+  },
+  {
+    "gene": [
+      1,
+      0,
+      11
+    ],
+    "error": 17,
+    "counterexample": [
+      1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      1,
+      0,
+      12
+    ],
+    "error": 27,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      2
+    ],
+    "error": 35,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      3
+    ],
+    "error": 49,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      4
+    ],
+    "error": 64,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      5
+    ],
+    "error": 82,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      6
+    ],
+    "error": 102,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      -6
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      7
+    ],
+    "error": 122,
+    "counterexample": [
+      1,
+      0,
+      -6,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      8
+    ],
+    "error": 144,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      9
+    ],
+    "error": 166,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -9
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      10
+    ],
+    "error": 188,
+    "counterexample": [
+      1,
+      0,
+      -9,
+      -10
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      11
+    ],
+    "error": 210,
+    "counterexample": [
+      1,
+      0,
+      -10,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      1,
+      2,
+      12
+    ],
+    "error": 232,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      -12
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      2
+    ],
+    "error": 54,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      3
+    ],
+    "error": 132,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      4
+    ],
+    "error": 345,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -21
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      5
+    ],
+    "error": 908,
+    "counterexample": [
+      1,
+      0,
+      -21,
+      -55
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      6
+    ],
+    "error": 2380,
+    "counterexample": [
+      1,
+      0,
+      -55,
+      -144
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      7
+    ],
+    "error": 6233,
+    "counterexample": [
+      1,
+      0,
+      -144,
+      -377
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      8
+    ],
+    "error": 16320,
+    "counterexample": [
+      1,
+      0,
+      -377,
+      -987
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      9
+    ],
+    "error": 42728,
+    "counterexample": [
+      1,
+      0,
+      -987,
+      -2584
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      10
+    ],
+    "error": 111865,
+    "counterexample": [
+      1,
+      0,
+      -2584,
+      -6765
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      11
+    ],
+    "error": 292868,
+    "counterexample": [
+      1,
+      0,
+      -6765,
+      -17711
+    ]
+  },
+  {
+    "gene": [
+      1,
+      3,
+      12
+    ],
+    "error": 766740,
+    "counterexample": [
+      1,
+      0,
+      -17711,
+      -46368
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      2
+    ],
+    "error": 85,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      3
+    ],
+    "error": 308,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      4
+    ],
+    "error": 1146,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      -56
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      5
+    ],
+    "error": 4282,
+    "counterexample": [
+      1,
+      0,
+      -56,
+      -209
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      6
+    ],
+    "error": 15984,
+    "counterexample": [
+      1,
+      0,
+      -209,
+      -780
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      7
+    ],
+    "error": 59656,
+    "counterexample": [
+      1,
+      0,
+      -780,
+      -2911
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      8
+    ],
+    "error": 222642,
+    "counterexample": [
+      1,
+      0,
+      -2911,
+      -10864
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      9
+    ],
+    "error": 830914,
+    "counterexample": [
+      1,
+      0,
+      -10864,
+      -40545
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      10
+    ],
+    "error": 3101016,
+    "counterexample": [
+      1,
+      0,
+      -40545,
+      -151316
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      11
+    ],
+    "error": 11573152,
+    "counterexample": [
+      1,
+      0,
+      -151316,
+      -564719
+    ]
+  },
+  {
+    "gene": [
+      1,
+      4,
+      12
+    ],
+    "error": 43191594,
+    "counterexample": [
+      1,
+      0,
+      -564719,
+      -2107560
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      2
+    ],
+    "error": 78,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      3
+    ],
+    "error": 132,
+    "counterexample": [
+      1,
+      0,
+      4,
+      9
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      4
+    ],
+    "error": 190,
+    "counterexample": [
+      1,
+      0,
+      9,
+      14
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      5
+    ],
+    "error": 248,
+    "counterexample": [
+      1,
+      0,
+      14,
+      19
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      6
+    ],
+    "error": 306,
+    "counterexample": [
+      1,
+      0,
+      19,
+      24
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      7
+    ],
+    "error": 364,
+    "counterexample": [
+      1,
+      0,
+      24,
+      29
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      8
+    ],
+    "error": 422,
+    "counterexample": [
+      1,
+      0,
+      29,
+      34
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      9
+    ],
+    "error": 480,
+    "counterexample": [
+      1,
+      0,
+      34,
+      39
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      10
+    ],
+    "error": 538,
+    "counterexample": [
+      1,
+      0,
+      39,
+      44
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      11
+    ],
+    "error": 596,
+    "counterexample": [
+      1,
+      0,
+      44,
+      49
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -4,
+      12
+    ],
+    "error": 654,
+    "counterexample": [
+      1,
+      0,
+      49,
+      54
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      2
+    ],
+    "error": 65,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      3
+    ],
+    "error": 109,
+    "counterexample": [
+      1,
+      0,
+      3,
+      7
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      4
+    ],
+    "error": 157,
+    "counterexample": [
+      1,
+      0,
+      7,
+      11
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      5
+    ],
+    "error": 205,
+    "counterexample": [
+      1,
+      0,
+      11,
+      15
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      6
+    ],
+    "error": 253,
+    "counterexample": [
+      1,
+      0,
+      15,
+      19
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      7
+    ],
+    "error": 301,
+    "counterexample": [
+      1,
+      0,
+      19,
+      23
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      8
+    ],
+    "error": 349,
+    "counterexample": [
+      1,
+      0,
+      23,
+      27
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      9
+    ],
+    "error": 397,
+    "counterexample": [
+      1,
+      0,
+      27,
+      31
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      10
+    ],
+    "error": 445,
+    "counterexample": [
+      1,
+      0,
+      31,
+      35
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      11
+    ],
+    "error": 493,
+    "counterexample": [
+      1,
+      0,
+      35,
+      39
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -3,
+      12
+    ],
+    "error": 541,
+    "counterexample": [
+      1,
+      0,
+      39,
+      43
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      2
+    ],
+    "error": 52,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      3
+    ],
+    "error": 86,
+    "counterexample": [
+      1,
+      0,
+      2,
+      5
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      4
+    ],
+    "error": 124,
+    "counterexample": [
+      1,
+      0,
+      5,
+      8
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      5
+    ],
+    "error": 162,
+    "counterexample": [
+      1,
+      0,
+      8,
+      11
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      6
+    ],
+    "error": 200,
+    "counterexample": [
+      1,
+      0,
+      11,
+      14
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      7
+    ],
+    "error": 238,
+    "counterexample": [
+      1,
+      0,
+      14,
+      17
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      8
+    ],
+    "error": 276,
+    "counterexample": [
+      1,
+      0,
+      17,
+      20
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      9
+    ],
+    "error": 314,
+    "counterexample": [
+      1,
+      0,
+      20,
+      23
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      10
+    ],
+    "error": 352,
+    "counterexample": [
+      1,
+      0,
+      23,
+      26
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      11
+    ],
+    "error": 390,
+    "counterexample": [
+      1,
+      0,
+      26,
+      29
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -2,
+      12
+    ],
+    "error": 428,
+    "counterexample": [
+      1,
+      0,
+      29,
+      32
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      2
+    ],
+    "error": 41,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      3
+    ],
+    "error": 63,
+    "counterexample": [
+      1,
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      4
+    ],
+    "error": 91,
+    "counterexample": [
+      1,
+      0,
+      3,
+      5
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      5
+    ],
+    "error": 119,
+    "counterexample": [
+      1,
+      0,
+      5,
+      7
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      6
+    ],
+    "error": 147,
+    "counterexample": [
+      1,
+      0,
+      7,
+      9
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      7
+    ],
+    "error": 175,
+    "counterexample": [
+      1,
+      0,
+      9,
+      11
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      8
+    ],
+    "error": 203,
+    "counterexample": [
+      1,
+      0,
+      11,
+      13
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      9
+    ],
+    "error": 231,
+    "counterexample": [
+      1,
+      0,
+      13,
+      15
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      10
+    ],
+    "error": 259,
+    "counterexample": [
+      1,
+      0,
+      15,
+      17
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      11
+    ],
+    "error": 287,
+    "counterexample": [
+      1,
+      0,
+      17,
+      19
+    ]
+  },
+  {
+    "gene": [
+      2,
+      -1,
+      12
+    ],
+    "error": 315,
+    "counterexample": [
+      1,
+      0,
+      19,
+      21
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      2
+    ],
+    "error": 38,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      3
+    ],
+    "error": 54,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      4
+    ],
+    "error": 78,
+    "counterexample": [
+      1,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      5
+    ],
+    "error": 104,
+    "counterexample": [
+      1,
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      6
+    ],
+    "error": 130,
+    "counterexample": [
+      1,
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      7
+    ],
+    "error": 156,
+    "counterexample": [
+      1,
+      0,
+      4,
+      5
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      8
+    ],
+    "error": 182,
+    "counterexample": [
+      1,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      9
+    ],
+    "error": 208,
+    "counterexample": [
+      1,
+      0,
+      6,
+      7
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      10
+    ],
+    "error": 234,
+    "counterexample": [
+      1,
+      0,
+      7,
+      8
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      11
+    ],
+    "error": 260,
+    "counterexample": [
+      1,
+      0,
+      8,
+      9
+    ]
+  },
+  {
+    "gene": [
+      2,
+      0,
+      12
+    ],
+    "error": 286,
+    "counterexample": [
+      1,
+      0,
+      9,
+      10
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      2
+    ],
+    "error": 34,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      3
+    ],
+    "error": 47,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      4
+    ],
+    "error": 61,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      5
+    ],
+    "error": 83,
+    "counterexample": [
+      1,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      6
+    ],
+    "error": 107,
+    "counterexample": [
+      1,
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      7
+    ],
+    "error": 131,
+    "counterexample": [
+      1,
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      8
+    ],
+    "error": 155,
+    "counterexample": [
+      1,
+      0,
+      4,
+      5
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      9
+    ],
+    "error": 179,
+    "counterexample": [
+      1,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      10
+    ],
+    "error": 203,
+    "counterexample": [
+      1,
+      0,
+      6,
+      7
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      11
+    ],
+    "error": 227,
+    "counterexample": [
+      1,
+      0,
+      7,
+      8
+    ]
+  },
+  {
+    "gene": [
+      2,
+      1,
+      12
+    ],
+    "error": 251,
+    "counterexample": [
+      1,
+      0,
+      8,
+      9
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      2
+    ],
+    "error": 63,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      3
+    ],
+    "error": 148,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      4
+    ],
+    "error": 362,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -21
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      5
+    ],
+    "error": 909,
+    "counterexample": [
+      1,
+      0,
+      -21,
+      -55
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      6
+    ],
+    "error": 2328,
+    "counterexample": [
+      1,
+      0,
+      -55,
+      -144
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      7
+    ],
+    "error": 6030,
+    "counterexample": [
+      1,
+      0,
+      -144,
+      -377
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      8
+    ],
+    "error": 15709,
+    "counterexample": [
+      1,
+      0,
+      -377,
+      -987
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      9
+    ],
+    "error": 41036,
+    "counterexample": [
+      1,
+      0,
+      -987,
+      -2584
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      10
+    ],
+    "error": 107330,
+    "counterexample": [
+      1,
+      0,
+      -2584,
+      -6765
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      11
+    ],
+    "error": 280877,
+    "counterexample": [
+      1,
+      0,
+      -6765,
+      -17711
+    ]
+  },
+  {
+    "gene": [
+      2,
+      3,
+      12
+    ],
+    "error": 735216,
+    "counterexample": [
+      1,
+      0,
+      -17711,
+      -46368
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      2
+    ],
+    "error": 94,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      3
+    ],
+    "error": 324,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      4
+    ],
+    "error": 1160,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      -56
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      5
+    ],
+    "error": 4258,
+    "counterexample": [
+      1,
+      0,
+      -56,
+      -209
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      6
+    ],
+    "error": 15798,
+    "counterexample": [
+      1,
+      0,
+      -209,
+      -780
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      7
+    ],
+    "error": 58844,
+    "counterexample": [
+      1,
+      0,
+      -780,
+      -2911
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      8
+    ],
+    "error": 219472,
+    "counterexample": [
+      1,
+      0,
+      -2911,
+      -10864
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      9
+    ],
+    "error": 818922,
+    "counterexample": [
+      1,
+      0,
+      -10864,
+      -40545
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      10
+    ],
+    "error": 3056078,
+    "counterexample": [
+      1,
+      0,
+      -40545,
+      -151316
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      11
+    ],
+    "error": 11405236,
+    "counterexample": [
+      1,
+      0,
+      -151316,
+      -564719
+    ]
+  },
+  {
+    "gene": [
+      2,
+      4,
+      12
+    ],
+    "error": 42564696,
+    "counterexample": [
+      1,
+      0,
+      -564719,
+      -2107560
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      2
+    ],
+    "error": 113,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      3
+    ],
+    "error": 308,
+    "counterexample": [
+      1,
+      0,
+      4,
+      13
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      4
+    ],
+    "error": 814,
+    "counterexample": [
+      1,
+      0,
+      13,
+      35
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      5
+    ],
+    "error": 2133,
+    "counterexample": [
+      1,
+      0,
+      35,
+      92
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      6
+    ],
+    "error": 5584,
+    "counterexample": [
+      1,
+      0,
+      92,
+      241
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      7
+    ],
+    "error": 14618,
+    "counterexample": [
+      1,
+      0,
+      241,
+      631
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      8
+    ],
+    "error": 38269,
+    "counterexample": [
+      1,
+      0,
+      631,
+      1652
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      9
+    ],
+    "error": 100188,
+    "counterexample": [
+      1,
+      0,
+      1652,
+      4325
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      10
+    ],
+    "error": 262294,
+    "counterexample": [
+      1,
+      0,
+      4325,
+      11323
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      11
+    ],
+    "error": 686693,
+    "counterexample": [
+      1,
+      0,
+      11323,
+      29644
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -4,
+      12
+    ],
+    "error": 1797784,
+    "counterexample": [
+      1,
+      0,
+      29644,
+      77609
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      2
+    ],
+    "error": 96,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      3
+    ],
+    "error": 260,
+    "counterexample": [
+      1,
+      0,
+      3,
+      10
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      4
+    ],
+    "error": 687,
+    "counterexample": [
+      1,
+      0,
+      10,
+      27
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      5
+    ],
+    "error": 1800,
+    "counterexample": [
+      1,
+      0,
+      27,
+      71
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      6
+    ],
+    "error": 4712,
+    "counterexample": [
+      1,
+      0,
+      71,
+      186
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      7
+    ],
+    "error": 12335,
+    "counterexample": [
+      1,
+      0,
+      186,
+      487
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      8
+    ],
+    "error": 32292,
+    "counterexample": [
+      1,
+      0,
+      487,
+      1275
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      9
+    ],
+    "error": 84540,
+    "counterexample": [
+      1,
+      0,
+      1275,
+      3338
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      10
+    ],
+    "error": 221327,
+    "counterexample": [
+      1,
+      0,
+      3338,
+      8739
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      11
+    ],
+    "error": 579440,
+    "counterexample": [
+      1,
+      0,
+      8739,
+      22879
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -3,
+      12
+    ],
+    "error": 1516992,
+    "counterexample": [
+      1,
+      0,
+      22879,
+      59898
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      2
+    ],
+    "error": 79,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      3
+    ],
+    "error": 212,
+    "counterexample": [
+      1,
+      0,
+      2,
+      7
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      4
+    ],
+    "error": 560,
+    "counterexample": [
+      1,
+      0,
+      7,
+      19
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      5
+    ],
+    "error": 1467,
+    "counterexample": [
+      1,
+      0,
+      19,
+      50
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      6
+    ],
+    "error": 3840,
+    "counterexample": [
+      1,
+      0,
+      50,
+      131
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      7
+    ],
+    "error": 10052,
+    "counterexample": [
+      1,
+      0,
+      131,
+      343
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      8
+    ],
+    "error": 26315,
+    "counterexample": [
+      1,
+      0,
+      343,
+      898
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      9
+    ],
+    "error": 68892,
+    "counterexample": [
+      1,
+      0,
+      898,
+      2351
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      10
+    ],
+    "error": 180360,
+    "counterexample": [
+      1,
+      0,
+      2351,
+      6155
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      11
+    ],
+    "error": 472187,
+    "counterexample": [
+      1,
+      0,
+      6155,
+      16114
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -2,
+      12
+    ],
+    "error": 1236200,
+    "counterexample": [
+      1,
+      0,
+      16114,
+      42187
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      2
+    ],
+    "error": 64,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      3
+    ],
+    "error": 164,
+    "counterexample": [
+      1,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      4
+    ],
+    "error": 433,
+    "counterexample": [
+      1,
+      0,
+      4,
+      11
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      5
+    ],
+    "error": 1134,
+    "counterexample": [
+      1,
+      0,
+      11,
+      29
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      6
+    ],
+    "error": 2968,
+    "counterexample": [
+      1,
+      0,
+      29,
+      76
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      7
+    ],
+    "error": 7769,
+    "counterexample": [
+      1,
+      0,
+      76,
+      199
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      8
+    ],
+    "error": 20338,
+    "counterexample": [
+      1,
+      0,
+      199,
+      521
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      9
+    ],
+    "error": 53244,
+    "counterexample": [
+      1,
+      0,
+      521,
+      1364
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      10
+    ],
+    "error": 139393,
+    "counterexample": [
+      1,
+      0,
+      1364,
+      3571
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      11
+    ],
+    "error": 364934,
+    "counterexample": [
+      1,
+      0,
+      3571,
+      9349
+    ]
+  },
+  {
+    "gene": [
+      3,
+      -1,
+      12
+    ],
+    "error": 955408,
+    "counterexample": [
+      1,
+      0,
+      9349,
+      24476
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      2
+    ],
+    "error": 59,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      3
+    ],
+    "error": 142,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      4
+    ],
+    "error": 372,
+    "counterexample": [
+      1,
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      5
+    ],
+    "error": 975,
+    "counterexample": [
+      1,
+      0,
+      3,
+      8
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      6
+    ],
+    "error": 2552,
+    "counterexample": [
+      1,
+      0,
+      8,
+      21
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      7
+    ],
+    "error": 6680,
+    "counterexample": [
+      1,
+      0,
+      21,
+      55
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      8
+    ],
+    "error": 17487,
+    "counterexample": [
+      1,
+      0,
+      55,
+      144
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      9
+    ],
+    "error": 45780,
+    "counterexample": [
+      1,
+      0,
+      144,
+      377
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      10
+    ],
+    "error": 119852,
+    "counterexample": [
+      1,
+      0,
+      377,
+      987
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      11
+    ],
+    "error": 313775,
+    "counterexample": [
+      1,
+      0,
+      987,
+      2584
+    ]
+  },
+  {
+    "gene": [
+      3,
+      0,
+      12
+    ],
+    "error": 821472,
+    "counterexample": [
+      1,
+      0,
+      2584,
+      6765
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      2
+    ],
+    "error": 54,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      3
+    ],
+    "error": 126,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      4
+    ],
+    "error": 315,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      5
+    ],
+    "error": 824,
+    "counterexample": [
+      1,
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      6
+    ],
+    "error": 2158,
+    "counterexample": [
+      1,
+      0,
+      3,
+      8
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      7
+    ],
+    "error": 5649,
+    "counterexample": [
+      1,
+      0,
+      8,
+      21
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      8
+    ],
+    "error": 14788,
+    "counterexample": [
+      1,
+      0,
+      21,
+      55
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      9
+    ],
+    "error": 38714,
+    "counterexample": [
+      1,
+      0,
+      55,
+      144
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      10
+    ],
+    "error": 101353,
+    "counterexample": [
+      1,
+      0,
+      144,
+      377
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      11
+    ],
+    "error": 265344,
+    "counterexample": [
+      1,
+      0,
+      377,
+      987
+    ]
+  },
+  {
+    "gene": [
+      3,
+      1,
+      12
+    ],
+    "error": 694678,
+    "counterexample": [
+      1,
+      0,
+      987,
+      2584
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      2
+    ],
+    "error": 63,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      3
+    ],
+    "error": 139,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      4
+    ],
+    "error": 317,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      5
+    ],
+    "error": 763,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      6
+    ],
+    "error": 1911,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      -6
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      7
+    ],
+    "error": 4897,
+    "counterexample": [
+      1,
+      0,
+      -6,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      8
+    ],
+    "error": 12695,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      9
+    ],
+    "error": 33091,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -9
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      10
+    ],
+    "error": 86469,
+    "counterexample": [
+      1,
+      0,
+      -9,
+      -10
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      11
+    ],
+    "error": 226195,
+    "counterexample": [
+      1,
+      0,
+      -10,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      3,
+      2,
+      12
+    ],
+    "error": 591983,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      -12
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      2
+    ],
+    "error": 113,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      3
+    ],
+    "error": 396,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -15
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      4
+    ],
+    "error": 1383,
+    "counterexample": [
+      1,
+      0,
+      -15,
+      -56
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      5
+    ],
+    "error": 4889,
+    "counterexample": [
+      1,
+      0,
+      -56,
+      -209
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      6
+    ],
+    "error": 17510,
+    "counterexample": [
+      1,
+      0,
+      -209,
+      -780
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      7
+    ],
+    "error": 63399,
+    "counterexample": [
+      1,
+      0,
+      -780,
+      -2911
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      8
+    ],
+    "error": 231483,
+    "counterexample": [
+      1,
+      0,
+      -2911,
+      -10864
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      9
+    ],
+    "error": 850466,
+    "counterexample": [
+      1,
+      0,
+      -10864,
+      -40545
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      10
+    ],
+    "error": 3138773,
+    "counterexample": [
+      1,
+      0,
+      -40545,
+      -151316
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      11
+    ],
+    "error": 11621859,
+    "counterexample": [
+      1,
+      0,
+      -151316,
+      -564719
+    ]
+  },
+  {
+    "gene": [
+      3,
+      4,
+      12
+    ],
+    "error": 43131960,
+    "counterexample": [
+      1,
+      0,
+      -564719,
+      -2107560
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      2
+    ],
+    "error": 154,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      3
+    ],
+    "error": 578,
+    "counterexample": [
+      1,
+      0,
+      4,
+      17
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      4
+    ],
+    "error": 2160,
+    "counterexample": [
+      1,
+      0,
+      17,
+      64
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      5
+    ],
+    "error": 8060,
+    "counterexample": [
+      1,
+      0,
+      64,
+      239
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      6
+    ],
+    "error": 30078,
+    "counterexample": [
+      1,
+      0,
+      239,
+      892
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      7
+    ],
+    "error": 112250,
+    "counterexample": [
+      1,
+      0,
+      892,
+      3329
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      8
+    ],
+    "error": 418920,
+    "counterexample": [
+      1,
+      0,
+      3329,
+      12424
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      9
+    ],
+    "error": 1563428,
+    "counterexample": [
+      1,
+      0,
+      12424,
+      46367
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      10
+    ],
+    "error": 5834790,
+    "counterexample": [
+      1,
+      0,
+      46367,
+      173044
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      11
+    ],
+    "error": 21775730,
+    "counterexample": [
+      1,
+      0,
+      173044,
+      645809
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -4,
+      12
+    ],
+    "error": 81268128,
+    "counterexample": [
+      1,
+      0,
+      645809,
+      2410192
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      2
+    ],
+    "error": 133,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      3
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      3
+    ],
+    "error": 497,
+    "counterexample": [
+      1,
+      0,
+      3,
+      13
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      4
+    ],
+    "error": 1857,
+    "counterexample": [
+      1,
+      0,
+      13,
+      49
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      5
+    ],
+    "error": 6929,
+    "counterexample": [
+      1,
+      0,
+      49,
+      183
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      6
+    ],
+    "error": 25857,
+    "counterexample": [
+      1,
+      0,
+      183,
+      683
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      7
+    ],
+    "error": 96497,
+    "counterexample": [
+      1,
+      0,
+      683,
+      2549
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      8
+    ],
+    "error": 360129,
+    "counterexample": [
+      1,
+      0,
+      2549,
+      9513
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      9
+    ],
+    "error": 1344017,
+    "counterexample": [
+      1,
+      0,
+      9513,
+      35503
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      10
+    ],
+    "error": 5015937,
+    "counterexample": [
+      1,
+      0,
+      35503,
+      132499
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      11
+    ],
+    "error": 18719729,
+    "counterexample": [
+      1,
+      0,
+      132499,
+      494493
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -3,
+      12
+    ],
+    "error": 69862977,
+    "counterexample": [
+      1,
+      0,
+      494493,
+      1845473
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      2
+    ],
+    "error": 112,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      2
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      3
+    ],
+    "error": 416,
+    "counterexample": [
+      1,
+      0,
+      2,
+      9
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      4
+    ],
+    "error": 1554,
+    "counterexample": [
+      1,
+      0,
+      9,
+      34
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      5
+    ],
+    "error": 5798,
+    "counterexample": [
+      1,
+      0,
+      34,
+      127
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      6
+    ],
+    "error": 21636,
+    "counterexample": [
+      1,
+      0,
+      127,
+      474
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      7
+    ],
+    "error": 80744,
+    "counterexample": [
+      1,
+      0,
+      474,
+      1769
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      8
+    ],
+    "error": 301338,
+    "counterexample": [
+      1,
+      0,
+      1769,
+      6602
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      9
+    ],
+    "error": 1124606,
+    "counterexample": [
+      1,
+      0,
+      6602,
+      24639
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      10
+    ],
+    "error": 4197084,
+    "counterexample": [
+      1,
+      0,
+      24639,
+      91954
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      11
+    ],
+    "error": 15663728,
+    "counterexample": [
+      1,
+      0,
+      91954,
+      343177
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -2,
+      12
+    ],
+    "error": 58457826,
+    "counterexample": [
+      1,
+      0,
+      343177,
+      1280754
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      2
+    ],
+    "error": 93,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      1
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      3
+    ],
+    "error": 335,
+    "counterexample": [
+      1,
+      0,
+      1,
+      5
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      4
+    ],
+    "error": 1251,
+    "counterexample": [
+      1,
+      0,
+      5,
+      19
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      5
+    ],
+    "error": 4667,
+    "counterexample": [
+      1,
+      0,
+      19,
+      71
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      6
+    ],
+    "error": 17415,
+    "counterexample": [
+      1,
+      0,
+      71,
+      265
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      7
+    ],
+    "error": 64991,
+    "counterexample": [
+      1,
+      0,
+      265,
+      989
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      8
+    ],
+    "error": 242547,
+    "counterexample": [
+      1,
+      0,
+      989,
+      3691
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      9
+    ],
+    "error": 905195,
+    "counterexample": [
+      1,
+      0,
+      3691,
+      13775
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      10
+    ],
+    "error": 3378231,
+    "counterexample": [
+      1,
+      0,
+      13775,
+      51409
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      11
+    ],
+    "error": 12607727,
+    "counterexample": [
+      1,
+      0,
+      51409,
+      191861
+    ]
+  },
+  {
+    "gene": [
+      4,
+      -1,
+      12
+    ],
+    "error": 47052675,
+    "counterexample": [
+      1,
+      0,
+      191861,
+      716035
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      2
+    ],
+    "error": 86,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      3
+    ],
+    "error": 296,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      4
+    ],
+    "error": 1100,
+    "counterexample": [
+      1,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      5
+    ],
+    "error": 4104,
+    "counterexample": [
+      1,
+      0,
+      4,
+      15
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      6
+    ],
+    "error": 15314,
+    "counterexample": [
+      1,
+      0,
+      15,
+      56
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      7
+    ],
+    "error": 57150,
+    "counterexample": [
+      1,
+      0,
+      56,
+      209
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      8
+    ],
+    "error": 213284,
+    "counterexample": [
+      1,
+      0,
+      209,
+      780
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      9
+    ],
+    "error": 795984,
+    "counterexample": [
+      1,
+      0,
+      780,
+      2911
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      10
+    ],
+    "error": 2970650,
+    "counterexample": [
+      1,
+      0,
+      2911,
+      10864
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      11
+    ],
+    "error": 11086614,
+    "counterexample": [
+      1,
+      0,
+      10864,
+      40545
+    ]
+  },
+  {
+    "gene": [
+      4,
+      0,
+      12
+    ],
+    "error": 41375804,
+    "counterexample": [
+      1,
+      0,
+      40545,
+      151316
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      2
+    ],
+    "error": 80,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      3
+    ],
+    "error": 269,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      4
+    ],
+    "error": 977,
+    "counterexample": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      5
+    ],
+    "error": 3641,
+    "counterexample": [
+      1,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      6
+    ],
+    "error": 13587,
+    "counterexample": [
+      1,
+      0,
+      4,
+      15
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      7
+    ],
+    "error": 50705,
+    "counterexample": [
+      1,
+      0,
+      15,
+      56
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      8
+    ],
+    "error": 189231,
+    "counterexample": [
+      1,
+      0,
+      56,
+      209
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      9
+    ],
+    "error": 706217,
+    "counterexample": [
+      1,
+      0,
+      209,
+      780
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      10
+    ],
+    "error": 2635635,
+    "counterexample": [
+      1,
+      0,
+      780,
+      2911
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      11
+    ],
+    "error": 9836321,
+    "counterexample": [
+      1,
+      0,
+      2911,
+      10864
+    ]
+  },
+  {
+    "gene": [
+      4,
+      1,
+      12
+    ],
+    "error": 36709647,
+    "counterexample": [
+      1,
+      0,
+      10864,
+      40545
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      2
+    ],
+    "error": 88,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -2
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      3
+    ],
+    "error": 274,
+    "counterexample": [
+      1,
+      0,
+      -2,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      4
+    ],
+    "error": 934,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -4
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      5
+    ],
+    "error": 3364,
+    "counterexample": [
+      1,
+      0,
+      -4,
+      -5
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      6
+    ],
+    "error": 12400,
+    "counterexample": [
+      1,
+      0,
+      -5,
+      -6
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      7
+    ],
+    "error": 46090,
+    "counterexample": [
+      1,
+      0,
+      -6,
+      -7
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      8
+    ],
+    "error": 171790,
+    "counterexample": [
+      1,
+      0,
+      -7,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      9
+    ],
+    "error": 640876,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -9
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      10
+    ],
+    "error": 2391496,
+    "counterexample": [
+      1,
+      0,
+      -9,
+      -10
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      11
+    ],
+    "error": 8924866,
+    "counterexample": [
+      1,
+      0,
+      -10,
+      -11
+    ]
+  },
+  {
+    "gene": [
+      4,
+      2,
+      12
+    ],
+    "error": 33307702,
+    "counterexample": [
+      1,
+      0,
+      -11,
+      -12
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      2
+    ],
+    "error": 107,
+    "counterexample": [
+      1,
+      0,
+      -1,
+      -3
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      3
+    ],
+    "error": 354,
+    "counterexample": [
+      1,
+      0,
+      -3,
+      -8
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      4
+    ],
+    "error": 1194,
+    "counterexample": [
+      1,
+      0,
+      -8,
+      -21
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      5
+    ],
+    "error": 4099,
+    "counterexample": [
+      1,
+      0,
+      -21,
+      -55
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      6
+    ],
+    "error": 14340,
+    "counterexample": [
+      1,
+      0,
+      -55,
+      -144
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      7
+    ],
+    "error": 50988,
+    "counterexample": [
+      1,
+      0,
+      -144,
+      -377
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      8
+    ],
+    "error": 183645,
+    "counterexample": [
+      1,
+      0,
+      -377,
+      -987
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      9
+    ],
+    "error": 667954,
+    "counterexample": [
+      1,
+      0,
+      -987,
+      -2584
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      10
+    ],
+    "error": 2447214,
+    "counterexample": [
+      1,
+      0,
+      -2584,
+      -6765
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      11
+    ],
+    "error": 9013659,
+    "counterexample": [
+      1,
+      0,
+      -6765,
+      -17711
+    ]
+  },
+  {
+    "gene": [
+      4,
+      3,
+      12
+    ],
+    "error": 33326640,
+    "counterexample": [
+      1,
+      0,
+      -17711,
+      -46368
+    ]
+  }
+]

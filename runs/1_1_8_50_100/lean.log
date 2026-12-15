@@ -1,0 +1,8 @@
+'stride_1' depends on axioms: [propext, Quot.sound]
+'stride_2' depends on axioms: [propext, Quot.sound]
+'stride_3' depends on axioms: [propext, Quot.sound]
+'stride_4' depends on axioms: [propext, Quot.sound]
+'stride_5' depends on axioms: [propext, Quot.sound]
+'stride_6' depends on axioms: [propext, Quot.sound]
+'stride_7' depends on axioms: [propext, Quot.sound]
+'stride_8' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,29 @@
+{
+  "query": "tropical cycles Lyness periodic recurrence",
+  "leads": [
+    {
+      "title": "1847. Cycles",
+      "doi": "10.2307/3609268"
+    },
+    {
+      "title": "Lyness cycles",
+      "doi": "10.1017/mag.2017.59"
+    },
+    {
+      "title": "1581. Cycles",
+      "doi": "10.2307/3606036"
+    },
+    {
+      "title": "2952. Cycles",
+      "doi": "10.2307/3612778"
+    },
+    {
+      "title": "2731. Linear recurrence relations",
+      "doi": "10.2307/3610131"
+    },
+    {
+      "title": "2951. Lyness' periodic sequence",
+      "doi": "10.2307/3612777"
+    }
+  ]
+}
